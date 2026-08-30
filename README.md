@@ -10,9 +10,9 @@ o app gera uma tela em letra grande, agrupada por **seção** (ex.: *Niguiri Ex�
 
 ### Recursos
 
-- Cardápio padrão de rodízio já preenchido, **totalmente editável dentro do app**
-  (renomear, adicionar e remover seções e peças) para bater com o cardápio da casa.
-- Busca rápida de peça.
+- Cardápio do Sunsaki já preenchido, **totalmente editável dentro do app**
+  (renomear, adicionar e remover seções e peças).
+- Busca rápida de peça e barra de atalhos para pular direto para uma seção.
 - Tela-comanda em tela cheia, contraste alto, pensada para ser lida do outro lado da mesa.
 - Rodadas: ao confirmar **Pedido anotado**, a rodada é arquivada, os contadores zeram e o
   total da refeição continua somando.
@@ -25,5 +25,5 @@ Abra `rodizio/index.html` em qualquer navegador. Não há build nem dependência
 
 ### Cardápio
 
-Os itens que vêm por padrão são um rodízio japonês genérico, usados como ponto de partida.
-Toque em **Editar cardápio** para ajustá-los ao restaurante.
+O cardápio que vem por padrão é o do rodízio do Sunsaki (18 seções, 97 itens).
+Toque em **Editar** para ajustá-lo a qualquer outra casa.
